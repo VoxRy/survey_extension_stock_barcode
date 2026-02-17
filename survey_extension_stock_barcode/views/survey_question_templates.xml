@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="question_container" inherit_id="survey.question_container">
+        <!-- Add custom data attributes -->
+        <xpath expr="//div[@t-att-id='question.id']" position="attributes">
+            <attribute name="t-att-data-is-barcode">question.is_barcode_field</attribute>
+        </xpath>
+    </template>
+</odoo>
