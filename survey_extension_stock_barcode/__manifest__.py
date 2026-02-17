@@ -8,7 +8,7 @@
     "summary": "Adds Serial Number (Barcode) validation against Stock to Surveys.",
     "author": "Kais Akram",
     "license": "LGPL-3",
-    "depends": ["survey", "stock"],
+    "depends": ["survey", "stock", "survey_answer_xlsx_simple"],
     "data": [
         "views/survey_survey_views.xml",
         "views/survey_question_views.xml",

@@ -6,7 +6,7 @@
         <field name="inherit_id" ref="survey.survey_user_input_view_form"/>
         <field name="arch" type="xml">
             <xpath expr="//group" position="after">
-                <group string="Massbiome Barcode">
+                <group string="Massbiome Barcode" attrs="{'invisible': [('is_special_form', '=', False)]}">
                     <field name="barcode_sn"/>
                 </group>
             </xpath>

@@ -6,7 +6,7 @@
         <field name="inherit_id" ref="survey.survey_form"/>
         <field name="arch" type="xml">
             <xpath expr="//field[@name='user_id']" position="after">
-                <field name="restricted_product_id"/>
+                <field name="restricted_product_id" attrs="{'invisible': [('is_special_form', '=', False)]}"/>
             </xpath>
         </field>
     </record>
